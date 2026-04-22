@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    color: #333;
+    font-size: 36px;
+    text-transform: capitalize;
+}
+
+h3 {
+    color: #2421da;
+    font-size: 22px;
+}
+
+
+button:hover {
+    background-color: #ff1f5a;
+}
